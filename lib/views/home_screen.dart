@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:sa_formativa_petshop_sqlite/controllers/pet_controller.dart';
 import 'package:sa_formativa_petshop_sqlite/model/pet_model.dart';
+import 'package:sa_formativa_petshop_sqlite/views/add_pet_screen.dart';
+import 'package:sa_formativa_petshop_sqlite/views/pet_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

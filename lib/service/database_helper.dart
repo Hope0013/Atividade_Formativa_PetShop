@@ -48,7 +48,7 @@ class DatabaseHelper {
           observacoes TEXT,
           FOREIGN KEY(petId) REFERENCES pets(id) ON DELETE CASCADE)''');
       },
-      onConfigure: (db) async => await db.execute("PRAGMA foreign_key = ON"), // Garante o delete on cascade
+      onConfigure: (db) async => await db.execute("PRAGMA foreign_keys = ON"), // Garante o delete on cascade
       );
   }
 
